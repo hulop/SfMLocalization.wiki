@@ -46,7 +46,7 @@ use following commands in the directory where you want to build OpenCV
 `$ sudo ldconfig`  
 
 ## setting after installing OpenCV 3.0  
-disable libdc1394 by following command if you want to suppress warning [link](http://stackoverflow.com/questions/12689304/ctypes-error-libdc1394-error-failed-to-initialize-libdc1394)  
+disable libdc1394 by following command if you want to suppress warning [(See here for detail)](http://stackoverflow.com/questions/12689304/ctypes-error-libdc1394-error-failed-to-initialize-libdc1394)  
   
 `$ sudo ln /dev/null /dev/raw1394`  
   
