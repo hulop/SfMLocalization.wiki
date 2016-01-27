@@ -20,7 +20,7 @@
 `$ pip install yajl` (Caution, Do not install yajl-py)  
 
 # Install OpenCV 3.0  
-## setting before install
+## setting before install OpenCV 3.0
 install prerequisites for viz component by following command  
   
 `$ apt-get install libvtk6-dev`
@@ -30,3 +30,17 @@ install prerequisites for python module by following commands
 `$ pip install numpy`  
 `$ apt-get install libgtk2.0-dev`  
   
+## install OpenCV 3.0
+use following commands in the directory where you want to build OpenCV  
+  
+`$ mkdir -p opencv/bld`  
+`$ cd opencv`  
+`$ wget https://github.com/Itseez/opencv/archive/3.0.0.zip -O opencv-3.0.0.zip`  
+`$ unzip opencv-3.0.0.zip`  
+`$ wget https://github.com/Itseez/opencv_contrib/archive/3.0.0.zip -O opencv-contrib-3.0.0.zip`  
+`$ unzip opencv-contrib-3.0.0.zip`  
+`$ cd bld`  
+`$ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.0.0 -D WITH_VTK=ON -D WITH_OPENMP=ON -D WITH_CUDA=OFF -D OPENCV_EXTRA_MODULES_PATH=/home/ishihara/package/opencv/opencv_contrib-3.0.0/modules /home/ishihara/package/opencv/opencv-3.0.0`  
+`$ make -j5`  
+`$ sudo make install`  
+`$ sudo ldconfig`  
