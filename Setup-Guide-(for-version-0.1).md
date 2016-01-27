@@ -56,3 +56,33 @@ add following lines to the file ".bashrc"
 `export LD_LIBRARY_PATH=/opt/opencv-3.0.0/lib:$LD_LIBRARY_PATH`  
 `export PYTHONPATH=/opt/opencv-3.0.0/lib/python2.7/dist-packages:$PYTHON_PATH`  
   
+# Install OpenMVG 0.8.1  
+install prerequisites by following command  
+  
+install BLAS & LAPACK  
+`$ apt-get install libatlas-base-dev`  
+  
+install Eigen  
+  
+`$ apt-get install libeigen3-dev`  
+  
+install SuiteSparse  
+  
+`$ apt-get install libsuitesparse-dev`  
+  
+install glog + gflags  
+  
+`$ apt-get install libgoogle-glog-dev`  
+  
+install Ceres by following commands  
+  
+`$ mkdir -p ceres/bld`  
+`$ cd ceres`  
+`$ wget http://ceres-solver.org/ceres-solver-1.10.0.tar.gz`  
+`$ tar zxf ceres-solver-1.10.0.tar.gz`  
+`$ cd bld`  
+`$ cmake -D CMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+`$ make -j2`  
+`$ make test`  
+`$ sudo make install`  
+  
