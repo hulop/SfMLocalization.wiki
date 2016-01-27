@@ -17,15 +17,13 @@
 `$ apt-get install libyajl-dev`  
 `$ pip install yajl` (Caution, Do not install yajl-py)  
 
-# Install OpenCV 3.0
-
-setting before install
-
-install prerequisites for viz component 
-
-$ apt-get install libvtk6-dev
-
-install prerequisites for python module
-
-$ pip install numpy
-$ apt-get install libgtk2.0-dev
+# Install OpenCV 3.0  
+## setting before install
+install prerequisites for viz component by following command  
+`$ apt-get install libvtk6-dev`
+  
+install prerequisites for python module by following commands  
+  
+`$ pip install numpy`  
+`$ apt-get install libgtk2.0-dev`  
+  
