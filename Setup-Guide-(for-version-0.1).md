@@ -50,3 +50,9 @@ disable libdc1394 by following command if you want to suppress warning [(See her
   
 `$ sudo ln /dev/null /dev/raw1394`  
   
+## user settings to use OpenCV 3.0  
+add following lines to the file ".bashrc"  
+  
+`export LD_LIBRARY_PATH=/opt/opencv-3.0.0/lib:$LD_LIBRARY_PATH`  
+`export PYTHONPATH=/opt/opencv-3.0.0/lib/python2.7/dist-packages:$PYTHON_PATH`  
+  
