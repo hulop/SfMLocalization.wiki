@@ -1,6 +1,8 @@
 # Install dependent software  
 1. Install Ubuntu 14.04  
+  
 2. install dependent Python libraries by following commands  
+  
 `$ apt-get install python-pip`  
 `$ apt-get install python-dev`  
   
@@ -20,6 +22,7 @@
 # Install OpenCV 3.0  
 ## setting before install
 install prerequisites for viz component by following command  
+  
 `$ apt-get install libvtk6-dev`
   
 install prerequisites for python module by following commands  
