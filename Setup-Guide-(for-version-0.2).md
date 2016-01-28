@@ -58,7 +58,7 @@ add following lines to the file ".bashrc"
 `export LD_LIBRARY_PATH=/opt/opencv-3.0.0/lib:$LD_LIBRARY_PATH`  
 `export PYTHONPATH=/opt/opencv-3.0.0/lib/python2.7/dist-packages:$PYTHON_PATH`  
   
-# Install OpenMVG 0.8.1  
+# Install OpenMVG 0.9  
 install prerequisites by following command  
   
 install BLAS & LAPACK  
@@ -88,11 +88,11 @@ install Ceres by following commands
 `$ make test`  
 `$ sudo make install`  
   
-## install OpenMVG 0.8.1
+## install OpenMVG 0.9
 use following commands in the directory where you want to build OpenMVG  
   
-(use this to get specific version, v0.8.1)  
-`$ git clone -b v0.8.1 --recursive https://github.com/openMVG/openMVG.git`  
+(use this to get specific version, v0.9)  
+`$ git clone -b v0.9 --recursive https://github.com/openMVG/openMVG.git`  
   
 To make OpenMVG work with Node.js, you need to modify build setting. Open the file "openMVG/src/CMakeLists.txt" by text editor, and add option "-fPIC" to 58th line, and 59th line.  
   
@@ -118,7 +118,7 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 `$ cd openMVG_Build`  
 `$ export OpenCV_DIR=/opt/opencv-3.0.0/share/OpenCV`  
 `$ cmake -DCMAKE_BUILD_TYPE=Release -DOpenMVG_BUILD_TESTS:BOOL=ON -DOpenMVG_BUILD_EXAMPLES:BOOL=ON -DCERES_EIGEN_VERSION="3.2.0" -DEIGEN_INCLUDE_DIR_HINTS:STRING="/usr/include/eigen3/" -DOpenMVG_USE_OPENCV=ON . ../openMVG/src/`  
-`$ make -j2`  
+`$ make -j4`  
 `$ make test`  
 `$ sudo make install`  
   
