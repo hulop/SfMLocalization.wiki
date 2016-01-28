@@ -120,3 +120,8 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 `$ make test`  
 `$ sudo make install`  
   
+# Build SfMLocalization tools
+Download and intall Eclipse IDE for C/C++ Developers from [here](https://www.eclipse.org/downloads/).  
+  
+After installing Eclipse, install PyDev Eclipse plugin From the menu "Help"->"Eclipse Marketplace". You can search by inputting "PyDev".  
+  
