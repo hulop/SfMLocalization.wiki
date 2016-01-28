@@ -1,3 +1,6 @@
+This page explains how to setup SfMLocalization tools on Ubuntu 14.04.  
+Some steps are not mandatory, but explains about useful software.  
+  
 # Install dependent software  
 1. Install Ubuntu 14.04  
   
