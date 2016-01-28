@@ -1,6 +1,5 @@
 This page explains how to setup SfMLocalization tools on Ubuntu 14.04.  
-Some steps are not mandatory, but explains about useful software.  
-  
+
 # Install dependent software  
 1. Install Ubuntu 14.04  
   
@@ -127,4 +126,9 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 Download and intall Eclipse IDE for C/C++ Developers from [here](https://www.eclipse.org/downloads/).  
   
 After installing Eclipse, install PyDev Eclipse plugin From the menu "Help"->"Eclipse Marketplace". You can search by inputting "PyDev".  
+  
+Install MeshLab (not mandatory, but useful to see the result)  
+  
+Check out code from [here](https://github.com/hulop/SfMLocalization).  
+Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.  
   
