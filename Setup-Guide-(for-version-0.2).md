@@ -160,3 +160,7 @@ If you checkout the code to "/home/ishihara/workspace", please add following lin
 export PYTHONPATH=$PYTHONPATH:/home/ishihara/workspace/PyVisionLocalizeCommon/src:/home/ishihara/workspace/PyVisionLocalizeBeaconCommon/src  
   
 Open "PyVisionLocalizeCommon/src/hulo_param/ReconstructParam.py" by editor, and modify the parameter "WORKSPACE_DIR" for your path.  
+  
+# Setup visualization server
+Install Apache Tomcat (version 7 is tested).  
+  
