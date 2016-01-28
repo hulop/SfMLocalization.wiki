@@ -19,7 +19,8 @@ This page explains how to setup SfMLocalization tools on Ubuntu 14.04.
 `$ pip install matplotlib`  
   
 `$ apt-get install libyajl-dev`  
-`$ pip install yajl` (Caution, Do not install yajl-py)  
+`$ apt-get install git` (Necessary to install yajl)  
+`$ pip install yajl` (**Caution.** Do not install yajl-py)  
 
 # Install OpenCV 3.0  
 ## setting before install OpenCV 3.0
