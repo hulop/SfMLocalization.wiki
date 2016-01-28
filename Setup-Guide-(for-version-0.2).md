@@ -167,5 +167,5 @@ export PYTHONPATH=/home/ishihara/workspace/PyVisionLocalizeCommon/src:/home/ishi
 Open "PyVisionLocalizeCommon/src/hulo_param/ReconstructParam.py" by editor, and modify the parameter "WORKSPACE_DIR" for your path.  
   
 # Setup visualization server
-Install Apache Tomcat (version 7 is tested).  
-  
+## Install Apache Tomcat (version 7 is tested).  
+Download archive and extract it anywhere you want to install (for example, /opt/apache-tomcat-7.0.64  
