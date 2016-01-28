@@ -126,7 +126,9 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 ## Setup environment
 Download and intall Eclipse IDE for C/C++ Developers from [here](https://www.eclipse.org/downloads/).  
   
-After installing Eclipse, install PyDev Eclipse plugin From the menu "Help"->"Eclipse Marketplace". You can search by inputting "PyDev".  
+After installing Eclipse, install PyDev Eclipse plugin from the menu "Help"->"Eclipse Marketplace". You can search by inputting "PyDev".  
+  
+Install Eclipse web development plugin from the menu "Help"->"Install New Software". Select your Eclipse update site, and select "Web, XML, Java EE and OSGi Enterprise Development". (not mandatory, but useful for visualization project)  
   
 Install MeshLab (not mandatory, but useful to see the result)  
   
