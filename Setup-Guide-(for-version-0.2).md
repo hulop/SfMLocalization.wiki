@@ -179,7 +179,17 @@ Create Alias of nodejs command (gyp expects the command "node"). Detail is [here
   
 `$ sudo ln -s /usr/bin/nodejs /usr/bin/node`  
   
-(Optional) Install development environment for Node.js. 
+Install development environment for Node.js. (This is not mandatory, but useful for development.)
   
 Open Eclipse, and search Nodeclipse from Eclipse marketplace.  
+  
+Select "package.json" in "VisionLocalizeServer" projectect, and select right click menu "Run As"->"npm install". This will install dependent packages in "node_modules" of "VisionLocalizeServer".  
+  
+Move to the "VisionLocalizeServer" by command prompt window, and type following command.  
+  
+`$ node-gyp clean configure build`  
+  
+Type following command in "VisionLocalizeServer" folder to confirm if you can run server.  
+  
+`$ node app.js`  
   
