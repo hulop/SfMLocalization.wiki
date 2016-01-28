@@ -94,7 +94,7 @@ use following commands in the directory where you want to build OpenMVG
 (use this to get specific version, v0.9)  
 `$ git clone -b v0.9 --recursive https://github.com/openMVG/openMVG.git`  
   
-To make OpenMVG work with Node.js, you need to modify build setting. Open the file "openMVG/src/CMakeLists.txt" by text editor, and add option "-fPIC" to 58th line, and 59th line.  
+To make OpenMVG work with Node.js, you need to modify build setting. Open the file "openMVG/src/CMakeLists.txt" by text editor, and add option "-fPIC" to 92th line, and 93th line.  
   
 [original CMakeLists.txt]  
 ```
