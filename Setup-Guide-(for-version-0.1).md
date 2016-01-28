@@ -95,16 +95,16 @@ use following commands in the directory where you want to build OpenMVG
 To make OpenMVG work with Node.js, you need to modify build setting. Open the file "openMVG/src/CMakeLists.txt" by text editor, and add option "-fPIC" to 58th line, and 59th line.  
   
 [original CMakeLists.txt]  
-IF (UNIX AND NOT OpenMVG_BUILD_COVERAGE)  
-  SET(CMAKE_C_FLAGS_RELEASE "-O3")  
-  SET(CMAKE_CXX_FLAGS_RELEASE "-O3")  
-ENDIF ()  
+    IF (UNIX AND NOT OpenMVG_BUILD_COVERAGE)  
+      SET(CMAKE_C_FLAGS_RELEASE "-O3")  
+      SET(CMAKE_CXX_FLAGS_RELEASE "-O3")  
+    ENDIF ()  
   
 [modified CMakeLists.txt]  
-IF (UNIX AND NOT OpenMVG_BUILD_COVERAGE)  
-  SET(CMAKE_C_FLAGS_RELEASE "-O3 -fPIC")  
-  SET(CMAKE_CXX_FLAGS_RELEASE "-O3 -fPIC")  
-ENDIF ()  
+    IF (UNIX AND NOT OpenMVG_BUILD_COVERAGE)  
+      SET(CMAKE_C_FLAGS_RELEASE "-O3 -fPIC")  
+      SET(CMAKE_CXX_FLAGS_RELEASE "-O3 -fPIC")  
+    ENDIF ()  
   
 After modifying "openMVG/src/CMakeLists.txt", start build by following steps.  
   
