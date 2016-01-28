@@ -43,7 +43,7 @@ use following commands in the directory where you want to build OpenCV
 `$ unzip opencv-contrib-3.0.0.zip`  
 `$ cd bld`  
 `$ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.0.0 -D WITH_VTK=ON -D WITH_OPENMP=ON -D WITH_CUDA=OFF -D OPENCV_EXTRA_MODULES_PATH=/home/ishihara/package/opencv/opencv_contrib-3.0.0/modules /home/ishihara/package/opencv/opencv-3.0.0`  
-`$ make -j5`  
+`$ make -j4`  
 `$ sudo make install`  
 `$ sudo ldconfig`  
 
@@ -84,7 +84,7 @@ install Ceres by following commands
 `$ tar zxf ceres-solver-1.10.0.tar.gz`  
 `$ cd bld`  
 `$ cmake -D CMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
-`$ make -j2`  
+`$ make -j4`  
 `$ make test`  
 `$ sudo make install`  
   
