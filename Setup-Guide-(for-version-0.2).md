@@ -1,1 +1,156 @@
-Under construction.
+This page explains how to setup SfMLocalization tools on Ubuntu 14.04.  
+
+# Install dependent software  
+1. Install Ubuntu 14.04  
+  
+2. install dependent Python libraries by following commands  
+  
+`$ apt-get install python-pip`  
+`$ apt-get install python-dev`  
+  
+`$ pip install numpy`  
+  
+`$ apt-get intall gfortran`  
+`$ apt-get install libatlas-base-dev`  
+`$ pip install scipy`  
+  
+`$ apt-get install libfreetype6-dev`  
+`$ apt-get install libxft2-dev`  
+`$ pip install matplotlib`  
+  
+`$ apt-get install libyajl-dev`  
+`$ apt-get install git` (Necessary to install yajl)  
+`$ pip install yajl` (**Caution.** Do not install yajl-py)  
+
+# Install OpenCV 3.0  
+## setting before install OpenCV 3.0
+install prerequisites for viz component by following command  
+  
+`$ apt-get install libvtk6-dev`
+  
+install prerequisites for python module by following commands  
+  
+`$ apt-get install libgtk2.0-dev`  
+  
+## install OpenCV 3.0
+use following commands in the directory where you want to build OpenCV  
+  
+`$ mkdir -p opencv/bld`  
+`$ cd opencv`  
+`$ wget https://github.com/Itseez/opencv/archive/3.0.0.zip -O opencv-3.0.0.zip`  
+`$ unzip opencv-3.0.0.zip`  
+`$ wget https://github.com/Itseez/opencv_contrib/archive/3.0.0.zip -O opencv-contrib-3.0.0.zip`  
+`$ unzip opencv-contrib-3.0.0.zip`  
+`$ cd bld`  
+`$ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.0.0 -D WITH_VTK=ON -D WITH_OPENMP=ON -D WITH_CUDA=OFF -D OPENCV_EXTRA_MODULES_PATH=/home/ishihara/package/opencv/opencv_contrib-3.0.0/modules /home/ishihara/package/opencv/opencv-3.0.0`  
+`$ make -j4`  
+`$ sudo make install`  
+`$ sudo ldconfig`  
+
+## (Optional step) setting after installing OpenCV 3.0  
+disable libdc1394 by following command if you want to suppress warning [(See here for detail)](http://stackoverflow.com/questions/12689304/ctypes-error-libdc1394-error-failed-to-initialize-libdc1394)  
+  
+`$ sudo ln /dev/null /dev/raw1394`  
+  
+## user settings to use OpenCV 3.0  
+add following lines to the file ".bashrc"  
+  
+`export LD_LIBRARY_PATH=/opt/opencv-3.0.0/lib:$LD_LIBRARY_PATH`  
+`export PYTHONPATH=/opt/opencv-3.0.0/lib/python2.7/dist-packages:$PYTHON_PATH`  
+  
+# Install OpenMVG 0.8.1  
+install prerequisites by following command  
+  
+install BLAS & LAPACK  
+`$ apt-get install libatlas-base-dev`  
+  
+install Eigen  
+  
+`$ apt-get install libeigen3-dev`  
+  
+install SuiteSparse  
+  
+`$ apt-get install libsuitesparse-dev`  
+  
+install glog + gflags  
+  
+`$ apt-get install libgoogle-glog-dev`  
+  
+install Ceres by following commands  
+  
+`$ mkdir -p ceres/bld`  
+`$ cd ceres`  
+`$ wget http://ceres-solver.org/ceres-solver-1.10.0.tar.gz`  
+`$ tar zxf ceres-solver-1.10.0.tar.gz`  
+`$ cd bld`  
+`$ cmake -D CMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+`$ make -j4`  
+`$ make test`  
+`$ sudo make install`  
+  
+## install OpenMVG 0.8.1
+use following commands in the directory where you want to build OpenMVG  
+  
+(use this to get specific version, v0.8.1)  
+`$ git clone -b v0.8.1 --recursive https://github.com/openMVG/openMVG.git`  
+  
+To make OpenMVG work with Node.js, you need to modify build setting. Open the file "openMVG/src/CMakeLists.txt" by text editor, and add option "-fPIC" to 58th line, and 59th line.  
+  
+[original CMakeLists.txt]  
+```
+IF (UNIX AND NOT OpenMVG_BUILD_COVERAGE)  
+  SET(CMAKE_C_FLAGS_RELEASE "-O3")  
+  SET(CMAKE_CXX_FLAGS_RELEASE "-O3")  
+ENDIF ()  
+```
+  
+[modified CMakeLists.txt]  
+```
+IF (UNIX AND NOT OpenMVG_BUILD_COVERAGE)  
+  SET(CMAKE_C_FLAGS_RELEASE "-O3 -fPIC")  
+  SET(CMAKE_CXX_FLAGS_RELEASE "-O3 -fPIC")  
+ENDIF ()  
+```
+  
+After modifying "openMVG/src/CMakeLists.txt", start build by following steps.  
+  
+`$ mkdir openMVG_Build`  
+`$ cd openMVG_Build`  
+`$ export OpenCV_DIR=/opt/opencv-3.0.0/share/OpenCV`  
+`$ cmake -DCMAKE_BUILD_TYPE=Release -DOpenMVG_BUILD_TESTS:BOOL=ON -DOpenMVG_BUILD_EXAMPLES:BOOL=ON -DCERES_EIGEN_VERSION="3.2.0" -DEIGEN_INCLUDE_DIR_HINTS:STRING="/usr/include/eigen3/" -DOpenMVG_USE_OPENCV=ON . ../openMVG/src/`  
+`$ make -j2`  
+`$ make test`  
+`$ sudo make install`  
+  
+# Build SfMLocalization tools
+## Setup environment
+Download and intall Eclipse IDE for C/C++ Developers from [here](https://www.eclipse.org/downloads/).  
+  
+After installing Eclipse, install PyDev Eclipse plugin From the menu "Help"->"Eclipse Marketplace". You can search by inputting "PyDev".  
+  
+Install MeshLab (not mandatory, but useful to see the result)  
+  
+Check out code from [here](https://github.com/hulop/SfMLocalization).  
+  
+**Caution.** Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.  
+  
+## Build C++ projects
+Build following C++ projects from Eclipse  
+  
+* ExtFeatAndMatch
+* OpenMVG_BA
+* OpenMVGLocalization_AKAZE
+  
+**Caution.** Before compiling following project, please change all projects to "Release" mode by following steps.  
+1. right click the project on Eclipse  
+2. select right click menu "Properties"  
+3. select "C/C++ Build" and click "Manage Configurations". Set Active for "Release" configuration.  
+4. If you find "Release" folder and executable file in "Release" folder after building project, project setting is successfully changed to "Release" mode.  
+  
+## Setup Python environment
+Set PYTHONPATH for "PyVisionLocalizeCommon/src".  
+If you checkout the code to "/home/ishihara/workspace", please add following line to your .bashrc.  
+  
+export PYTHONPATH=$PYTHONPATH:/home/ishihara/workspace/PyVisionLocalizeCommon/src  
+  
+Open "PyVisionLocalizeCommon/src/hulo_param/ReconstructParam.py" by editor, and modify the parameter "WORKSPACE_DIR" for your path.  
