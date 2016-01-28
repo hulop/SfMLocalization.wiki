@@ -130,6 +130,8 @@ After installing Eclipse, install PyDev Eclipse plugin From the menu "Help"->"Ec
   
 Install MeshLab (not mandatory, but useful to see the result)  
   
+`$ apt-get install meshlab`
+  
 Check out code from [here](https://github.com/hulop/SfMLocalization).  
   
 **Caution.** Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.  
