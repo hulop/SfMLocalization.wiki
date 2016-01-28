@@ -157,6 +157,6 @@ Build following C++ projects from Eclipse
 Set PYTHONPATH for "PyVisionLocalizeCommon/src".  
 If you checkout the code to "/home/ishihara/workspace", please add following line to your .bashrc.  
   
-export PYTHONPATH=$PYTHONPATH:/home/ishihara/workspace/PyVisionLocalizeCommon/src  
+export PYTHONPATH=$PYTHONPATH:/home/ishihara/workspace/PyVisionLocalizeCommon/src:/home/ishihara/workspace/PyVisionLocalizeBeaconCommon/src  
   
 Open "PyVisionLocalizeCommon/src/hulo_param/ReconstructParam.py" by editor, and modify the parameter "WORKSPACE_DIR" for your path.  
