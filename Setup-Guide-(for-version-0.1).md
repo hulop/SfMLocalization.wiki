@@ -123,6 +123,7 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 `$ sudo make install`  
   
 # Build SfMLocalization tools
+## Setup environment
 Download and intall Eclipse IDE for C/C++ Developers from [here](https://www.eclipse.org/downloads/).  
   
 After installing Eclipse, install PyDev Eclipse plugin From the menu "Help"->"Eclipse Marketplace". You can search by inputting "PyDev".  
@@ -130,19 +131,23 @@ After installing Eclipse, install PyDev Eclipse plugin From the menu "Help"->"Ec
 Install MeshLab (not mandatory, but useful to see the result)  
   
 Check out code from [here](https://github.com/hulop/SfMLocalization).  
-**Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.**  
   
-Build following C++ projects from Eclipse.  
-Before compiling following project, please change all projects to "Release" mode by following steps.  
-1. right click the project on Eclipse  
-2. select right click menu "Properties"  
-3. select "C/C++ Build" and click "Manage Configurations". Set Active for "Release" configuration.  
-4. If you find "Release" folder and executable file in "Release" folder after building project, project setting is successfully changed to "Release" mode.  
+**Caution.** Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.  
+  
+## Build C++ projects
+Build following C++ projects from Eclipse  
   
 * ExtFeatAndMatch
 * OpenMVG_BA
 * OpenMVGLocalization_AKAZE
   
+**Caution.** Before compiling following project, please change all projects to "Release" mode by following steps.  
+1. right click the project on Eclipse  
+2. select right click menu "Properties"  
+3. select "C/C++ Build" and click "Manage Configurations". Set Active for "Release" configuration.  
+4. If you find "Release" folder and executable file in "Release" folder after building project, project setting is successfully changed to "Release" mode.  
+  
+## Setup Python environment
 Set PYTHONPATH for "PyVisionLocalizeCommon/src".  
 If you checkout the code to "/home/ishihara/workspace", please add following line to your .bashrc.  
   
