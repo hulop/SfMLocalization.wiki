@@ -132,6 +132,8 @@ Install Eclipse web development plugin from the menu "Help"->"Install New Softwa
   
 Install MeshLab (not mandatory, but useful to see the result)  
   
+`$ apt-get install meshlab`
+  
 Check out code from [here](https://github.com/hulop/SfMLocalization).  
   
 **Caution.** Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.  
