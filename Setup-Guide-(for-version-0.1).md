@@ -30,7 +30,6 @@ install prerequisites for viz component by following command
   
 install prerequisites for python module by following commands  
   
-`$ pip install numpy`  
 `$ apt-get install libgtk2.0-dev`  
   
 ## install OpenCV 3.0
