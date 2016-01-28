@@ -130,5 +130,22 @@ After installing Eclipse, install PyDev Eclipse plugin From the menu "Help"->"Ec
 Install MeshLab (not mandatory, but useful to see the result)  
   
 Check out code from [here](https://github.com/hulop/SfMLocalization).  
-Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.  
+**Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.**  
   
+Build following C++ projects from Eclipse.  
+Before compiling following project, please change all projects to "Release" mode by following steps.  
+1. right click the project on Eclipse  
+2. select right click menu "Properties"  
+3. select "C/C++ Build" and click "Manage Configurations". Set Active for "Release" configuration.  
+4. If you find "Release" folder and executable file in "Release" folder after building project, project setting is successfully changed to "Release" mode.  
+  
+* ExtFeatAndMatch
+* OpenMVG_BA
+* OpenMVGLocalization_AKAZE
+  
+Set PYTHONPATH for "PyVisionLocalizeCommon/src".  
+If you checkout the code to "/home/ishihara/workspace", please add following line to your .bashrc.  
+  
+export PYTHONPATH=$PYTHONPATH:/home/ishihara/workspace/PyVisionLocalizeCommon/src  
+  
+Open "PyVisionLocalizeCommon/src/hulo_param/ReconstructParam.py" by editor, and modify the parameter "WORKSPACE_DIR" for your path.  
