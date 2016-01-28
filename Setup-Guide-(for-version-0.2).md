@@ -169,3 +169,17 @@ Open "PyVisionLocalizeCommon/src/hulo_param/ReconstructParam.py" by editor, and 
 # Setup visualization server
 ## Install Apache Tomcat (version 7 is tested).  
 Download archive and extract it anywhere you want to install (for example, /opt/apache-tomcat-7.0.64  
+
+# Setup localization server
+Install Node.js by following command.  
+  
+`$ apt-get install nodejs npm`  
+  
+Create Alias of nodejs command (gyp expects the command "node"). Detail is [here](http://stackoverflow.com/questions/18130164/nodejs-vs-node-on-ubuntu-12-04)
+  
+`$ sudo ln -s /usr/bin/nodejs /usr/bin/node`  
+  
+(Optional) Install development environment for Node.js. 
+  
+Open Eclipse, and search Nodeclipse from Eclipse marketplace.  
+  
