@@ -144,6 +144,7 @@ Build following C++ projects from Eclipse
 * ExtFeatAndMatch
 * OpenMVG_BA
 * OpenMVGLocalization_AKAZE
+* OpenMVGLocalization_AKAZE_BeaconMatch
   
 **Caution.** Before compiling following project, please change all projects to "Release" mode by following steps.  
 1. right click the project on Eclipse  
