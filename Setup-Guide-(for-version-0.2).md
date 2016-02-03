@@ -187,8 +187,7 @@ Create Alias of nodejs command (gyp expects the command "node"). Detail is [here
   
 `$ sudo ln -s /usr/bin/nodejs /usr/bin/node`  
   
-Install development environment for Node.js by following step. (This is not mandatory, but useful for development.)
-Open Eclipse, and search Nodeclipse from Eclipse marketplace.  
+After installing Eclipse, install Node.js Eclipse plugin from the menu "Help"->"Eclipse Marketplace". You can search by inputting "Nodeclipse".  
   
 Select "package.json" in "VisionLocalizeServer" projectect, and select right click menu "Run As"->"npm install". This will install dependent packages in "node_modules" of "VisionLocalizeServer".  
   
