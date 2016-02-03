@@ -139,9 +139,11 @@ You will find the file "/usr/local/share/openMVG/sensor_with_camera_database.txt
 ## Setup environment
 Download and intall Eclipse IDE for C/C++ Developers from [here](https://www.eclipse.org/downloads/).  
   
-After installing Eclipse, install PyDev Eclipse plugin from the menu "Help"->"Eclipse Marketplace". You can search by inputting "PyDev".  
+After installing Eclipse, install PyDev Eclipse plugin from the menu "Help"->"Eclipse Marketplace". You can search by inputting "PyDev". (not mandatory, but useful for python project)   
   
 Install Eclipse web development plugin from the menu "Help"->"Install New Software". Select your Eclipse update site, and select "Web, XML, Java EE and OSGi Enterprise Development". (not mandatory, but useful for visualization project)  
+  
+After installing Eclipse, install Node.js Eclipse plugin from the menu "Help"->"Eclipse Marketplace". You can search by inputting "Nodeclipse". (not mandatory, but useful for localization server project)  
   
 Install MeshLab (not mandatory, but useful to see the result)  
   
@@ -186,8 +188,6 @@ Install Node.js by following command.
 Create Alias of nodejs command (gyp expects the command "node"). Detail is [here](http://stackoverflow.com/questions/18130164/nodejs-vs-node-on-ubuntu-12-04)
   
 `$ sudo ln -s /usr/bin/nodejs /usr/bin/node`  
-  
-After installing Eclipse, install Node.js Eclipse plugin from the menu "Help"->"Eclipse Marketplace". You can search by inputting "Nodeclipse".  
   
 Select "package.json" in "VisionLocalizeServer" projectect, and select right click menu "Run As"->"npm install". This will install dependent packages in "node_modules" of "VisionLocalizeServer".  
   
