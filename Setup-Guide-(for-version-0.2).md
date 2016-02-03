@@ -143,7 +143,7 @@ After installing Eclipse, install PyDev Eclipse plugin from the menu "Help"->"Ec
   
 Install Eclipse web development plugin from the menu "Help"->"Install New Software". Select your Eclipse update site, and select "Web, XML, Java EE and OSGi Enterprise Development". (not mandatory, but useful for visualization project)  
   
-After installing Eclipse, install Node.js Eclipse plugin from the menu "Help"->"Eclipse Marketplace". You can search by inputting "Nodeclipse". (not mandatory, but useful for localization server project)  
+Install Node.js Eclipse plugin from the menu "Help"->"Eclipse Marketplace". You can search by inputting "Nodeclipse". (not mandatory, but useful for localization server project)  
   
 Install MeshLab (not mandatory, but useful to see the result)  
   
