@@ -76,12 +76,14 @@ install glog + gflags
   
 `$ apt-get install libgoogle-glog-dev`  
   
-Install Ceres by following commands. To use ceres from node.js, open CmakeLists.txt, and add `-fPIC` option to `CMAKE_C_FLAGS` and `CMAKE_CXX_FLAGS` by adding following lines before you build.  
+To use ceres from node.js, open CMakeLists.txt, and add `-fPIC` option to `CMAKE_C_FLAGS` and `CMAKE_CXX_FLAGS` by adding following lines in the beginning of the file before you build.  
   
 ```
 SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fPIC")
 SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -fPIC")
 ```
+  
+Install Ceres by following commands.  
   
 `$ mkdir -p ceres/bld`  
 `$ cd ceres`  
