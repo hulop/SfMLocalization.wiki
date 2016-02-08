@@ -179,7 +179,11 @@ Open "PyVisionLocalizeCommon/src/hulo_param/ReconstructParam.py" by editor, and 
 # Setup visualization server
 ## Install Apache Tomcat (version 7 is tested).  
 Download archive and extract it anywhere you want to install (for example, /opt/apache-tomcat-7.0.64  
-
+  
+## Copy jquery and three.js
+Copy jquery library to the folder "jquery"  
+Copy three.js library to the folder "three".  
+  
 # Setup localization server
 Install Node.js by following command.  
   
