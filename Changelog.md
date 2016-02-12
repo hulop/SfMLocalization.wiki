@@ -3,7 +3,7 @@ This version has following updates
 * accelerate reconstruction and localization speed by using iBeacon
 * accelerate reconstruction and localization speed by using BoW
 * localization server using Node.js
-* visualization server
+* visualization server using three.js
 * editor to add reference points to convert global coordinate
 * combine multiple 3D models
   
