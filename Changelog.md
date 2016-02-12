@@ -5,6 +5,7 @@ This version has following updates
 * localization server using Node.js
 * visualization server
 * editor to add reference points to convert global coordinate
+* combine multiple 3D models
   
 # version:0.1
 This is the initial release. It provides 3D reconstruction function from multiple videos. You can convert coordinate of 3D model to real world coordinate by using reference images. It also provides function to localize by images.
