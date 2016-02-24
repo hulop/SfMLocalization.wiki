@@ -8,7 +8,7 @@ You can use iBeacon signal to make reconstruction faster. We are preparing iPhon
 
 # organizing video folder
 Please create the folder in where you want to output 3D model. Following document assumes you create folder in <project directory path>.  
-Please create "Input" folder inside <project directory path>.  
+Please create "Input" folder inside ¥<project directory path¥>.  
 Please copy recorded videos to "Input" folder by following structure. "Input" folder can include multiple videos.  
 For example, if you build 3D model from 3 different videos, "Input" folders will be like this. 
 
@@ -34,5 +34,5 @@ Please undistort input videos before reconstructing 3D models by following steps
 3. execute following commands
 ```
 $ cd PyCalibration/src
-$ python calibrate.py <your project path>
+$ python calibrate.py <project directory path>
 ```
