@@ -7,3 +7,12 @@ The camera parameter file will be automatically created after you undistort imag
 $ cd PyReconstruct/src
 $ python reconstructGraph.py <project directory path> -k <camera parameter file path> --bow
 ```
+
+# convert coordinate of 3D model to real world coordinate
+You can convert 3D model to real world coordinate by following steps of (i) or (ii).
+
+## (i) Input coordinates of 3D points in created model
+
+## (ii) Input images which you know the real world coordinate of camera position
+
+
