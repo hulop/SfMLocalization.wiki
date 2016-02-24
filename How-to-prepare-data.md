@@ -26,3 +26,4 @@ Input　　
 ```
 
 # undistort videos
+Please undistort input videos before reconstructing 3D models by following steps.
