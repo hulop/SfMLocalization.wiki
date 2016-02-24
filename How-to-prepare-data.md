@@ -6,3 +6,19 @@ Please record videos by walking around places where you want to localize. To cre
 You can use iBeacon signal to make reconstruction faster. We are preparing iPhone application which can record video and iBeacon signal at the same time.
 
 # organizing video folder
+Please create the folder where you want to output 3D model. Then create "Input" folder inside that.
+Please copy recorded videos to "Input" folder by following structure. 
+"Input" folder can include multiple videos. 
+For example, if you build 3D model from 3 different videos, "Input" folders will be like this. 
+
+Input
+  |- 1
+     |   
+     |-- inputImg 
+  | 
+  |- 2 
+     |   
+     |-- inputImg
+  | 
+  |- 3 
+     |-- inputImg
