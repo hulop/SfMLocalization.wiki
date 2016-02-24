@@ -12,9 +12,9 @@ Please copy recorded videos to "Input" folder by following structure.
 For example, if you build 3D model from 3 different videos, "Input" folders will be like this. 
 
 Input
-  |- 1
-     |   
-     |-- inputImg 
+  　　|- 1
+  　　  　　|   
+  　　  　　|-- inputImg 
   | 
   |- 2 
      |   
