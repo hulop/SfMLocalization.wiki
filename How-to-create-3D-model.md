@@ -9,7 +9,7 @@ $ python reconstructGraph.py <project directory path> -k <camera parameter file 
 ```
 
 # convert coordinate of 3D model to real world coordinate
-You can convert 3D model to real world coordinate by following steps of (i) or (ii).
+You can convert 3D model to real world coordinate by the steps of (i) or (ii). (i) will be easier in many cases.
 
 ## (i) Input coordinates of 3D points in created model
 
