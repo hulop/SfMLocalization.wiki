@@ -28,4 +28,10 @@ Ref
  |--- refcoor.txt
 ```
 
-# Create dense 3D model (This is optional step for localization.)
+# Create dense 3D model (Optional step)
+You can create dense 3D model by following step, but this is not required for localization.  
+OpenMVG provides function to export data for MVE.  
+Please input sfm data file before converting global coordinate. (Use sfm_data.json, and do not use sfm_data_global.json)
+```
+openMVG_main_openMVG2MVE2 -i \<sfm data file\> -o \<output directory path\>
+```
