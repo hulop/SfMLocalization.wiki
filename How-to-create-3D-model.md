@@ -13,6 +13,10 @@ You can convert 3D model to real world coordinate by the steps of (i) or (ii). (
 
 ## (i) Input coordinates of 3D points in created model
 
+Type following command to create conversion matrix for real world coordinate.
+```
+python PyEvaluateAccuracy/src/localizeGlobalCoordinateRefPoint.py \<project directory path\> \<matches directory path\> \<sfm data directory path\>
+```
 ## (ii) Input images which you know the real world coordinate of camera position
 Create the folder "Ref" in \<project directory path\>, and put images and text file which has real world coordinate for each image. 
 
