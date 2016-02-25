@@ -27,3 +27,5 @@ Ref
  |
  |--- refcoor.txt
 ```
+
+# Create dense 3D model (This is optional step for localization.)
