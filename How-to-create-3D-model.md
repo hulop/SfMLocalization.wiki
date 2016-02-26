@@ -19,7 +19,7 @@ python PyReconstructUtils/src/sfmCoordinateEditor.py <sfm data file> <reference 
 ```
 
 Type following command to create conversion matrix for real world coordinate.  
-If you add "--reduce-points" option, sfm data file will be smaller and the localization performance will be improved. Note that once you use this option, sfm data file will be modified and you cannot use the same reference points file. Original sfm data file will be automatically saved as "sfm_Data_b4rp.json".
+If you add "--reduce-points" option, sfm data file will be smaller and the localization performance will be improved. Note that once you use this option, sfm data file will be modified and you cannot use the same reference points file. Original sfm data file will be automatically saved as "sfm_data_b4rp.json".
 
 ```
 $ python PyEvaluateAccuracy/src/localizeGlobalCoordinateRefPoint.py <project directory path> <matches directory path> <sfm data directory path>
