@@ -1,3 +1,7 @@
-To localize the image, please send following HTTP POST request.  
+To localize the image, please send following HTTP request.  
 
-* URL : http://\<your server\>:3000/localize
+* URL : http://\<your server address\>:3000/localize
+* Method : GET
+* parameters
+    * user : specify one of user ID which is written in your user.json
+    * map : specify one of map ID which is written in your map.json 
