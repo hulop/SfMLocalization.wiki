@@ -216,6 +216,7 @@ Move to the "VisionLocalizeServer" by command prompt window, and type following 
 `$ node-gyp clean configure build`  
   
 Type following command in "VisionLocalizeServer" folder to confirm if you can run server.  
+If you have map configuration and user configuration file, the localization server will run.  
   
 `$ node app.js`  
   
