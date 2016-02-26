@@ -181,8 +181,20 @@ Please set up visualization server by following steps.
 
 1. Install Apache Tomcat (version 7 is tested). You can install by downloading archive and extracting it anywhere you want to install (for example, /opt/apache-tomcat-7.0.64).  
 2. Check out the "Visualize3D" project to you Eclipse workspace.  
-3. Copy jquery library to the folder "jquery" in "Visualize3D" project.  
-4. Copy three.js library to the folder "three" in "Visualize3D" project.  
+3. Download compressed jquery library 1.x, and copy it to the folder "jquery" in "Visualize3D" project. Folder structure will be following.  
+
+```
+Visualize3D/WebContent/jquery/jquery.min.js
+```
+
+4. Download three.js library and copy "build/three.min.js", "examples/js", "examples/fonts" to the folder "three" in "Visualize3D" project. Folder structure will be following.  
+
+```
+Visualize3D/WebContent/three/three.min.js
+Visualize3D/WebContent/three/fonts
+Visualize3D/WebContent/three/js
+```
+
 5. Add Tomcat server to you Eclipse workspace.  
 6. Add application "Visualize3D" project to your server setting
 
