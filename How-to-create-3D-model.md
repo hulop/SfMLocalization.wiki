@@ -37,4 +37,10 @@ Ref
 
 # Create dense 3D model (Optional step)
 OpenMVG provides function to convert SfM result to the file format for dense reconstruction software.
-You can create dense 3D models by using MVE, etc., but this is not required step for localization.
+You can create dense 3D models by using MVE, etc., but this is not required step for localization.  
+  
+You can convert dense 3D model to real world coordinate by following command. Please make sure you have ASCII PLY file. Binary PLY file is not supported this command.
+
+```
+python PyReconstructUtils/src/transformPlyToGlobalCoordinate.py <Input ASCII PLY file path> <Matrix file to convert real world coordinate> <Output ASCII PLY file path> 
+```
