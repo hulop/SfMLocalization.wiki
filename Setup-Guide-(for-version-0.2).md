@@ -133,7 +133,7 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 ## setting after install openMVG 0.9
 You will find the file "/usr/local/share/openMVG/sensor_width_camera_database.txt". Copy this file as "cameraGenerated.txt" by following command.  
   
-`$ sudo cp /usr/local/share/openMVG/sensor_with_camera_database.txt /usr/local/share/openMVG/cameraGenerated.txt`  
+`$ sudo cp /usr/local/share/openMVG/sensor_width_camera_database.txt /usr/local/share/openMVG/cameraGenerated.txt`  
   
 # Build SfMLocalization tools
 ## Setup environment
