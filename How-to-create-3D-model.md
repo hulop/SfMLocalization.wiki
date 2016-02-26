@@ -12,6 +12,11 @@ $ python reconstructGraph.py <project directory path> -k <camera parameter file 
 You can convert 3D model to real world coordinate by the steps of (i) or (ii). (i) will be easier in many cases.
 
 ## (i) Input coordinates of 3D points in created model
+Type following command to launch the application to input coordinates of 3D points.
+
+```
+python PyReconstructUtils/src/sfmCoordinateEditor.py <sfm data file> <reference points json file>
+```
 
 Type following command to create conversion matrix for real world coordinate.
 
