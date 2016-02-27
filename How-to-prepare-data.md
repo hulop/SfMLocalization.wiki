@@ -29,7 +29,7 @@ Input　　
 # undistort videos
 Please undistort input videos before reconstructing 3D models by following steps.
 
-1. take videos of calibration pattern by using your camera
+1. take videos of calibration pattern by using your camera (please use calibration pattern like [this](http://docs.opencv.org/2.4/_downloads/pattern.png)
 2. put images of calibration pattern in the "img" folder of "PyCalibration" project
 3. execute following commands
 ```
