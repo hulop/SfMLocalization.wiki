@@ -29,9 +29,10 @@ Input　　
 # undistort videos
 Please undistort input videos before reconstructing 3D models by following steps.
 
-1. Take videos of calibration pattern by using your camera. Use calibration pattern like [this](http://docs.opencv.org/2.4/_downloads/pattern.png)
+1. Take videos of calibration pattern by using your camera. Use calibration pattern like [this].(http://docs.opencv.org/2.4/_downloads/pattern.png)
 2. Put images of calibration pattern in the "img" folder of "PyCalibration" project
-3. Execute following commands
+3. Execute following commands. Note that this command will overwrite original images with undistorted images. If you want to keep original images, please save original images in different folder before running this command.
+
 ```
 $ cd PyCalibration/src
 $ python calibrate.py <project directory path>
