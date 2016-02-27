@@ -10,6 +10,7 @@ You can use iBeacon signal to make reconstruction faster. We are preparing iPhon
 Please create the folder in where you want to output 3D model. Following document assumes you create folder in <project directory path>.  
 Please create "Input" folder inside \<project directory path\>.  
 Please copy recorded videos to "Input" folder by following structure. "Input" folder can include multiple videos.  
+If you use iBeacon signal, please save iBeacon signal in "csv" folder.
 For example, if you build 3D model from 3 different videos, "Input" folders will be like this. 
 
 ```
@@ -17,13 +18,16 @@ Input　　
   |- 1
      |   
      |-- inputImg 
+     |-- csv
   | 
   |- 2 
      |   
      |-- inputImg
+     |-- csv
   | 
   |- 3 
      |-- inputImg
+     |-- csv
 ```
 
 # undistort videos
