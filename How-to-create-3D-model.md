@@ -1,5 +1,6 @@
 # reconstruct 3D model from videos
-Please prepare videos in \<project directory path\>, and camera parameter file in \<camera parameter file path\>.
+Please prepare videos in \<project directory path\>, and camera parameter file in \<camera parameter file path\>.  Read this document [this document](https://github.com/hulop/SfMLocalization/wiki/How-to-prepare-data) about how to prepare videos. 
+
 You can create 3D model by following commands.  
 The camera parameter file will be automatically created after you undistort images in "PyCalibration/data/K.txt".
 
