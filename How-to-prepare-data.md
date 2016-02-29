@@ -7,8 +7,8 @@ Please record videos by walking around places where you want to localize. To cre
 You can use iBeacon signal to make reconstruction faster. We are preparing iPhone application which can record video and iBeacon signal at the same time.
 
 # organizing video folder
-Please create the folder in where you want to output 3D model. Following document assumes you create folder in <project directory path>.  
-Please create "Input" folder inside \<project directory path\>.  
+Please create the folder in where you want to output 3D model. Following document assumes you create folder in <model project directory path>.  
+Please create "Input" folder inside \<model project directory path\>.  
 Please copy recorded videos to "Input" folder by following structure. "Input" folder can include multiple videos.  
 If you use iBeacon signal, please save iBeacon signal in "csv" folder.
 For example, if you build 3D model from 3 different videos, "Input" folders will be like this. 
@@ -47,5 +47,5 @@ Please undistort input videos before reconstructing 3D models by following steps
 
 ```
 $ cd PyCalibration/src
-$ python calibrate.py <project directory path>
+$ python calibrate.py <model project directory path>
 ```
