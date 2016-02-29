@@ -10,7 +10,7 @@ $ cd PyReconstruct/src
 $ python reconstructGraph.py <project directory path> -k <camera parameter file path> --bow
 ```
   
-**Caution.** You cannot move reconstructed files to different directory as it is. Output "sfm_data.json" has absolute path. If you want to move reconstructed files to different directory, please use following command.  
+**Caution.** You cannot move reconstructed files to different directory as it is. Output "sfm_data.json" has hard coded path. If you want to move reconstructed files to different directory, please use following command.  
   
 ```
 $ python PyReconstructUtils/src/changeRootPathInOutputJson.py <input sfm_data.json> <output sfm_data.json> <directory path you want to move sfm result directory>
