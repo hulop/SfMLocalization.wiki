@@ -96,6 +96,10 @@ SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -fPIC")
 `$ make test`  
 `$ sudo make install`  
   
+Install Graphviz (not required, but OpenMVG will show warnings in reconstruction step if you dot have)  
+  
+`$ apt-get install graphviz`
+
 ## install OpenMVG 0.9
 use following commands in the directory where you want to build OpenMVG  
   
