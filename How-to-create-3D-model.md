@@ -13,22 +13,22 @@ $ python reconstructGraph.py <project directory path> -k <camera parameter file 
 You can convert 3D model to real world coordinate by the steps of (i) or (ii). (i) will be easier in many cases.
 
 ## (i) Input coordinates of 3D points in created model
-Type following command to launch the application to input coordinates of 3D points.
-
+Type following command to launch the application to input coordinates of 3D points.  
+  
 ```
 python PyReconstructUtils/src/sfmCoordinateEditor.py <sfm data file> <reference points json file>
 ```
-
-Type following command to create conversion matrix for real world coordinate.  
-If you add "--reduce-points" option, sfm data file will be smaller and the localization performance will be improved. Note that once you use this option, sfm data file will be modified and you cannot use the same reference points file. Original sfm data file will be automatically saved as "sfm_data_b4rp.json".
-
+  
+After you create reference points json file, type following command to create conversion matrix for real world coordinate.  
+If you add "--reduce-points" option, sfm data file will be smaller and the localization performance will be improved. Note that once you use this option, sfm data file will be modified and you cannot use the same reference points file. Original sfm data file will be automatically saved as "sfm_data_b4rp.json".  
+  
 ```
 $ python PyEvaluateAccuracy/src/localizeGlobalCoordinateRefPoint.py <project directory path> <matches directory path> <sfm data directory path>
 ```
-
+  
 ## (ii) Input images which you know the real world coordinate of camera position
-Create the folder "Ref" in \<project directory path\>, and put images and text file which has real world coordinate for each image. 
-
+Create the folder "Ref" in \<project directory path\>, and put images and text file which has real world coordinate for each image.  
+  
 ```
 Ref
  |
@@ -36,13 +36,13 @@ Ref
  |
  |--- refcoor.txt
 ```
-
+  
 # Create dense 3D model (Optional step)
 OpenMVG provides function to convert SfM result to the file format for dense reconstruction software.
 You can create dense 3D models by using MVE, etc., but this is not required step for localization.  
   
-You can convert dense 3D model to real world coordinate by following command. Please make sure you have ASCII PLY file. Binary PLY file is not supported this command.
-
+You can convert dense 3D model to real world coordinate by following command. Please make sure you have ASCII PLY file. Binary PLY file is not supported this command.  
+  
 ```
 python PyReconstructUtils/src/transformPlyToGlobalCoordinate.py <Input ASCII PLY file path> <Matrix file to convert real world coordinate> <Output ASCII PLY file path> 
 ```
