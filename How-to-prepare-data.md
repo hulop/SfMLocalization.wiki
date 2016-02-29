@@ -14,7 +14,7 @@ If you use iBeacon signal, please save iBeacon signal in "csv" folder.
 For example, if you build 3D model from 3 different videos, "Input" folders will be like this. 
 
 ```
-Input　　
+Input
   |- 1
      |   
      |-- inputImg 
