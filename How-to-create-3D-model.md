@@ -14,6 +14,7 @@ You can convert 3D model to real world coordinate by the steps of (i) or (ii). (
 
 ## (i) Input coordinates of 3D points in created model
 Type following command to launch the application to input coordinates of 3D points.  
+Please input 3D coordinate for more than 4 points. Note that you should use right hand side coordinate.
   
 ```
 python PyReconstructUtils/src/sfmCoordinateEditor.py <sfm data file> <reference points json file>
