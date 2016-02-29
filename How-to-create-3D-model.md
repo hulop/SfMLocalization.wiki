@@ -10,7 +10,7 @@ $ cd PyReconstruct/src
 $ python reconstructGraph.py <project directory path> -k <camera parameter file path> --bow
 ```
   
-The final output model will be saved to "<project directory path>/Output/final/Output/SfM/reconstruction/global/sfm_data.json". The visualization result will be saved to "<project directory path>/Output/final/Output/SfM/reconstruction/global/colorized.ply".
+The final output model will be saved to "\<project directory path\>/Output/final/Output/SfM/reconstruction/global/sfm_data.json". The visualization result will be saved to "\<project directory path\>/Output/final/Output/SfM/reconstruction/global/colorized.ply".
 
 **Caution.** You cannot move reconstructed files to different directory as it is. Output "sfm_data.json" has hard coded path. If you want to move reconstructed files to different directory, please use following command.  
   
