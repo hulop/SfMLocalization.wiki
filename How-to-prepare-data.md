@@ -31,7 +31,7 @@ Input　　
 ```
 
 # resize videos
-To make 3D reconstruction and localization faster, you had better resize images which will give good performance and accuracy. If you record videos in high quality (1920x1080), we recommend to resize images to 75\% size by following commands.  
+To make 3D reconstruction and localization faster, you should set image size which will give good performance and accuracy. If you record videos in high quality (1920x1080), we recommend to resize images to 75\% size by following commands.  
 
 ```
 $ mogrify -resize 75% *.jpg
