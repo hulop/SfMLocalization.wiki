@@ -9,7 +9,13 @@ To make reconstruction process faster, please use the option "--bow".
 $ cd PyReconstruct/src
 $ python reconstructGraph.py <project directory path> -k <camera parameter file path> --bow
 ```
-
+  
+**Caution.** You cannot move reconstructed files to different directory as it is. Output "sfm_data.json" has absolute path. If you want to move reconstructed files to different directory, please use following command.  
+  
+```
+$ python PyReconstructUtils/src/changeRootPathInOutputJson.py <input sfm_data.json> <output sfm_data.json> <directory path you want to move sfm result directory>
+```
+  
 # convert coordinate of 3D model to real world coordinate
 You can convert 3D model to real world coordinate by the steps of (i) or (ii). (i) will be easier in many cases.
 
