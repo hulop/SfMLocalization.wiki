@@ -8,6 +8,9 @@ User configuration (path of camera parameter files) is saved in "VisionLocalizeS
 * dist_mat_file : OpenCV camera distortion file in YAML format
 * scale_image : If you want to shrink image before localization, set this parameter (This value is optional, and should be less than 1.0)
 
+If you use "PyCalibration" project, you will have camera parameter file and camera distortion file in NumPy text format. You can create camera parameter file and camera distortion file in OpenCV YAML format by following command.
+
+
 ## Add new map configuration to localization server
 
 
