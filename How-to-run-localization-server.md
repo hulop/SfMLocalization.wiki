@@ -26,3 +26,6 @@ Map configuration (path of 3D model files) is saved in "VisionLocalizeServer/con
 * structure_ply_file : File path where sparse 3D model in real world coordinate is saved (usually <project directory>/Output/final/Output/SfM/reconstruction/global/colorized_global_structure.ply)
 * camera_ply_file : File path where camera trajectories for 3D reconstruction in real world coordinate is saved (usually <project directory>/Output/final/Output/SfM/reconstruction/global/colorized_camera_structure.ply)
 * dense_ply_file : File path where dense 3D model in real world coordinate is saved
+
+## Confirm if localization server is set correctly
+Please use 3D visualization server to check if map configuration is set correctly. You can use 3D visualization server by following [this](https://github.com/hulop/SfMLocalization/wiki/How-to-visualize-3D-model).
