@@ -1,7 +1,7 @@
 Localization server needs two setting file, "VisionLocalizeServer/config/map.json" and "VisionLocalizeServer/config/user.json". Each file has user configuration and map configuration respectively. You can add new settings by following steps.  
 
 ## Add new user configuration to localization server
-User configuration (path of camera parameter files) is saved in "VisionLocalizeServer/config/user.json". If you want to add new users, please add new entry to this file. "user.json". Each user entry have following parameters.
+User configuration (path of camera parameter files) is saved in "VisionLocalizeServer/config/user.json". If you want to add new users, please add new entry to this file. Each user entry have following parameters.
 
 * name : ID of user (This value should be unique)
 * k_mat_file : OpenCV camera parameter file in YAML format
@@ -17,5 +17,12 @@ $ python PyReconstructUtils/src/convertNumpyMatTxt2OpenCvMatYAML.py dist.txt dis
 ```
 
 ## Add new map configuration to localization server
+Map configuration (path of 3D model files) is saved in "VisionLocalizeServer/config/map.json". If you want to add new maps, please add new entry to this file. Each map entry have following parameters.
 
-
+* name : ID of map (This value should be unique)
+* sfm_data_dir : Directory path where SfM JSON file is located (usually <project directory>/Output/final/Output/SfM/reconstruction/global)
+* match_dir : Directory path where feature files are located (usually <project directory>/Output/final/Output/matches)
+* a_mat_file : File path where conversion matrix to real world coordinate is saved (usually <project directory>/Ref/Amat.yml)
+* structure_ply_file : File path where sparse 3D model in real world coordinate is saved (usually <project directory>/Output/final/Output/SfM/reconstruction/global/colorized_global_structure.ply)
+* camera_ply_file : File path where camera trajectories for 3D reconstruction in real world coordinate is saved (usually <project directory>/Output/final/Output/SfM/reconstruction/global/colorized_camera_structure.ply)
+* dense_ply_file : File path where dense 3D model in real world coordinate is saved
