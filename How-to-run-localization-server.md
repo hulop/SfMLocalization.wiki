@@ -10,6 +10,11 @@ User configuration (path of camera parameter files) is saved in "VisionLocalizeS
 
 If you use "PyCalibration" project, you will have camera parameter file and camera distortion file in NumPy text format. You can create camera parameter file and camera distortion file in OpenCV YAML format by following command.
 
+```
+$ cd <directory where you have camera parameter file (K.txt), and camera distortion file (dist.txt) 
+$ python PyReconstructUtils/src/convertNumpyMatTxt2OpenCvMatYAML.py K.txt K.yml K
+$ python PyReconstructUtils/src/convertNumpyMatTxt2OpenCvMatYAML.py dist.txt dist.yml dist
+```
 
 ## Add new map configuration to localization server
 
