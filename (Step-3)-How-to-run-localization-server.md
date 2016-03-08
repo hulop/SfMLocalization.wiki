@@ -29,4 +29,4 @@ Map configuration (path of 3D model files) is saved in "VisionLocalizeServer/con
 
 ## Confirm if localization server is set correctly
 Please use 3D visualization server to check if map configuration is set correctly. You can use 3D visualization server by following [this](https://github.com/hulop/SfMLocalization/wiki/(Step-4)-How-to-visualize-3D-model).  
-After you confirm you can see 3D model, please check localization function is working by sending request to server. You can send localization request by following [this](https://github.com/hulop/SfMLocalization/wiki/How-to-send-request-to-localization-server).
+After you confirm you can see 3D model, please check localization function is working by sending request to server. You can send localization request by following [this](https://github.com/hulop/SfMLocalization/wiki/(Step-5)-How-to-send-request-to-localization-server).
