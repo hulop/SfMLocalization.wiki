@@ -3,7 +3,7 @@ Please prepare videos in \<project directory path\>, and camera parameter file i
 
 You can create 3D model by following commands.  
 The camera parameter file will be automatically created in "PyCalibration/data/K.txt" after you undistort images.  
-To make reconstruction process faster, please use the option "--bow".
+We recommend to use the option "--bow". It will make reconstruction step faster.
 
 ```
 $ cd PyReconstruct/src
