@@ -23,7 +23,7 @@ You can convert 3D model to real world coordinate by the steps of (i) or (ii). (
 
 ## (i) Input coordinates of 3D points in created model
 Create the folder "Ref" in \<project directory path\>.
-Type following command to launch the application to input coordinates of 3D points. 
+Type following command to launch the application to input coordinates of 3D points.  
 **Caution.** Following items are important when inputing reference points  
 * Use right hand coordinate
 * Input 3D coordinate for more than 4 points (10 points will be enough)
