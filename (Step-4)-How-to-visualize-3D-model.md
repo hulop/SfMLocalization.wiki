@@ -9,6 +9,6 @@ After running Tomcat server, open URL "http://localhost:8080/Visualize3D/vis.htm
   
 `http://localhost:8080/Visualize3D/vis.html?map=<map ID you want to visualize>&user=<user ID you want to visualize>`
 
-If you also specify "demo" parameter as "true", html checkboxes will be hidden for demonstration mode.
+If you also specify "demo" parameter as "true", html checkboxes will be hidden for demonstration mode. The URL will be like this.
 
 `http://localhost:8080/Visualize3D/vis.html?map=<map ID you want to visualize>&user=<user ID you want to visualize>&demo=true`
