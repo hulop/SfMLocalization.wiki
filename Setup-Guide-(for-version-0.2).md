@@ -68,7 +68,7 @@ install Eigen
   
 `$ apt-get install libeigen3-dev`  
   
-install SuiteSparse (This is optional. If you install SuiteSparse, 3D reconstruction will be faster.)  
+install SuiteSparse (This is optional. If you install SuiteSparse, 3D reconstruction will be faster. SuiteSparse is distributed under LGPL license.)  
   
 `$ apt-get install libsuitesparse-dev`  
   
@@ -91,7 +91,13 @@ SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fPIC")
 SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -fPIC")
 ```
   
-`$ cmake -D CMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+If you do not want to use LGPL code of Eigen, type following command to create Makefile.  
+`$ cmake -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+
+If you want to use Eigen with LGPL code, type following command to create Makefile. 3D reconstruction will be faster.  
+`$ cmake -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+  
+After you create Makefile, please type following commands.
 `$ make -j4`  
 `$ make test`  
 `$ sudo make install`  
