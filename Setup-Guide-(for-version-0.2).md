@@ -84,11 +84,23 @@ Install Ceres by following commands.
 `$ tar zxf ceres-solver-1.10.0.tar.gz`  
 `$ cd bld`  
   
-To use ceres from node.js, open CMakeLists.txt, and add `-fPIC` option to `CMAKE_C_FLAGS` and `CMAKE_CXX_FLAGS` by adding following lines in the beginning of the file before you build.  
+To use ceres from node.js, open CMakeLists.txt, and add `-fPIC` option to `CMAKE_C_FLAGS` and `CMAKE_CXX_FLAGS` by adding following lines after the line 39. Original file will be like this.  
   
 ```
+PROJECT(CERES C CXX)
+
+# Set up the git hook to make Gerrit Change-Id: lines in commit messages.
+SET (LOCAL_GIT_DIRECTORY)
+```
+  
+```
+PROJECT(CERES C CXX)
+
 SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fPIC")
 SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -fPIC")
+
+# Set up the git hook to make Gerrit Change-Id: lines in commit messages.
+SET (LOCAL_GIT_DIRECTORY)
 ```
   
 If you do not want to use LGPL code of Eigen, type following command to create Makefile.  
