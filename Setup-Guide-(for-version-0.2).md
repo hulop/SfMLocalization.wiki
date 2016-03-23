@@ -68,7 +68,7 @@ install Eigen
   
 `$ apt-get install libeigen3-dev`  
   
-install SuiteSparse (This is optional. If you use SuiteSparse, it will be faster.)  
+install SuiteSparse (This is optional. If you install SuiteSparse, 3D reconstruction will be faster.)  
   
 `$ apt-get install libsuitesparse-dev`  
   
