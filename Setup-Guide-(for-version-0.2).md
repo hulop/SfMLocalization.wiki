@@ -68,7 +68,7 @@ install Eigen
   
 `$ apt-get install libeigen3-dev`  
   
-install SuiteSparse  
+install SuiteSparse (This is optional. If you use SuiteSparse, it will be faster.)  
   
 `$ apt-get install libsuitesparse-dev`  
   
