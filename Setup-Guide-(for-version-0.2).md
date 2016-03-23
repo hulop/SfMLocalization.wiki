@@ -86,6 +86,7 @@ Install Ceres by following commands.
   
 To use ceres from node.js, open CMakeLists.txt, and add `-fPIC` option to `CMAKE_C_FLAGS` and `CMAKE_CXX_FLAGS` by adding following lines after the line 39. Original file will be like this.  
   
+[original CMakeLists.txt]  
 ```
 PROJECT(CERES C CXX)
 
@@ -93,6 +94,7 @@ PROJECT(CERES C CXX)
 SET (LOCAL_GIT_DIRECTORY)
 ```
   
+[modified CMakeLists.txt]  
 ```
 PROJECT(CERES C CXX)
 
