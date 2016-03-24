@@ -111,7 +111,7 @@ If you do not want to use LGPL code of Eigen, type following command to create M
 `$ apt-get install libsuitesparse-dev`  
 `$ cmake -DSUITESPARSE:BOOL=ON -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
   
-After you create Makefile, please type following commands.
+After you create Makefile, please type following commands.  
 `$ make -j4`  
 `$ make test`  
 `$ sudo make install`  
