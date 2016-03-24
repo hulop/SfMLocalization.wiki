@@ -101,9 +101,9 @@ SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -fPIC")
 SET (LOCAL_GIT_DIRECTORY)
 ```
   
-If you want to use Ceres without LGPL dependency, create Makefile by the steps 1 (This is recommended.). If you can depend on LGPL software, create Makefile by the steps 2 (SuiteSparse will be used in Ceres).  
+If you want to use Ceres without LGPL dependency, create Makefile by the steps 1. If you can depend on LGPL software, create Makefile by the steps 2 (SuiteSparse will be used in Ceres).  
 
-1. Do not use SuiteSparse (3D reconstruction will be slower)  
+1. Do not use SuiteSparse (This is recommended setting. 3D reconstruction will be slower, but there is no dependency on LGPL software)  
 If you do not want to use LGPL code of Eigen, type following command to create Makefile.  
 `$ cmake -DSUITESPARSE:BOOL=OFF -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
   
