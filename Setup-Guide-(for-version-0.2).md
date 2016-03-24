@@ -103,11 +103,11 @@ SET (LOCAL_GIT_DIRECTORY)
   
 If you want to use Ceres with SuiteSparse (LGPL License), create Makefile by the steps 1. If you do not want to use, create Makefile by the steps 2.  
 
-1. Do not use SuiteSparse (3D reconstruction will be slower)
+1. Do not use SuiteSparse (3D reconstruction will be slower)  
 If you do not want to use LGPL code of Eigen, type following command to create Makefile.  
 `$ cmake -DSUITESPARSE:BOOL=OFF -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
-
-2. Use SuiteSparse (3D reconstruction will be faster)
+  
+2. Use SuiteSparse (3D reconstruction will be faster)  
 `$ apt-get install libsuitesparse-dev`  
 `$ cmake -DSUITESPARSE:BOOL=ON -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
   
