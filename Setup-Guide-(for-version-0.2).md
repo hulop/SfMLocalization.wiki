@@ -68,10 +68,6 @@ install Eigen
   
 `$ apt-get install libeigen3-dev`  
   
-install SuiteSparse (This is optional. If you install SuiteSparse, 3D reconstruction will be faster. SuiteSparse is distributed under LGPL license.)  
-  
-`$ apt-get install libsuitesparse-dev`  
-  
 install glog + gflags  
   
 `$ apt-get install libgoogle-glog-dev`  
@@ -105,11 +101,15 @@ SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -fPIC")
 SET (LOCAL_GIT_DIRECTORY)
 ```
   
-If you do not want to use LGPL code of Eigen, type following command to create Makefile.  
-`$ cmake -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+If you want to use with SuiteSparse (LGPL License), create Makefile by the steps (1). If you do not want to, create Makefile by the steps (2).  
 
-If you want to use Eigen with LGPL code, type following command to create Makefile. 3D reconstruction will be faster.  
-`$ cmake -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+1. Do not use SuiteSparse (3D reconstruction will be slower)
+If you do not want to use LGPL code of Eigen, type following command to create Makefile.  
+`$ cmake -DSUITESPARSE:BOOL=OFF -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+
+2. Use SuiteSparse (3D reconstruction will be faster)
+`$ apt-get install libsuitesparse-dev`  
+`$ cmake -DSUITESPARSE:BOOL=ON -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
   
 After you create Makefile, please type following commands.
 `$ make -j4`  
