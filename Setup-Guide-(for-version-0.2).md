@@ -68,10 +68,6 @@ install Eigen
   
 `$ apt-get install libeigen3-dev`  
   
-install glog + gflags  
-  
-`$ apt-get install libgoogle-glog-dev`  
-  
 Install Ceres by following commands.  
   
 `$ mkdir -p ceres/bld`  
@@ -148,7 +144,7 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 `$ mkdir openMVG_Build`  
 `$ cd openMVG_Build`  
 `$ export OpenCV_DIR=/opt/opencv-3.0.0/share/OpenCV`  
-`$ cmake -DCMAKE_BUILD_TYPE=Release -DOpenMVG_BUILD_TESTS:BOOL=ON -DOpenMVG_BUILD_EXAMPLES:BOOL=ON -DCERES_EIGEN_VERSION="3.2.0" -DEIGEN_INCLUDE_DIR_HINTS:STRING="/usr/include/eigen3/" -DOpenMVG_USE_OPENCV=ON -D OpenMVG_USE_OCVSIFT:BOOL=ON . ../openMVG/src/`  
+`$ cmake -DCMAKE_BUILD_TYPE=Release -DOpenMVG_BUILD_TESTS:BOOL=ON -DOpenMVG_BUILD_EXAMPLES:BOOL=ON -DCERES_EIGEN_VERSION="3.2.0" -DEIGEN_INCLUDE_DIR_HINTS:STRING="/usr/include/eigen3/" -DCERES_DIR_HINTS="/usr/local" -DOpenMVG_USE_OPENCV=ON -D OpenMVG_USE_OCVSIFT:BOOL=ON . ../openMVG/src/`  
 `$ make -j4`  
 `$ make test`  
 `$ sudo make install`  
