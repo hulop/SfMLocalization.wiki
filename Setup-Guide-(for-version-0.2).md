@@ -18,10 +18,6 @@ This page explains how to setup SfMLocalization tools on Ubuntu 14.04.
 `$ apt-get install libxft2-dev`  
 `$ pip install matplotlib`  
   
-`$ apt-get install libyajl-dev`  
-`$ apt-get install git` (Necessary to install yajl)  
-`$ pip install yajl` (**Caution.** Do not install yajl-py)  
-
 # Install OpenCV 3.0  
 ## setting before install OpenCV 3.0
 install prerequisites for viz component by following command  
