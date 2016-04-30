@@ -10,7 +10,7 @@ This page explains how to setup SfMLocalization tools on Ubuntu 14.04.
   
 `$ pip install numpy`  
   
-`$ apt-get intall gfortran`  
+`$ apt-get install gfortran`  
 `$ apt-get install libatlas-base-dev`  
 `$ pip install scipy`  
   
