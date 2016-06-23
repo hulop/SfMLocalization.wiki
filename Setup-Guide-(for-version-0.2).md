@@ -55,6 +55,7 @@ add following lines to the file ".bashrc"
 `export PYTHONPATH=/opt/opencv-3.0.0/lib/python2.7/dist-packages:$PYTHONPATH`  
   
 # Install OpenMVG 0.9  
+## setting before install OpenMVG 0.9  
 install prerequisites by following command  
   
 install BLAS & LAPACK  
