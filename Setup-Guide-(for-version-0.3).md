@@ -1,1 +1,1 @@
-TBD
+TBD (openMVG will be updated to 1.0, ceres will be updated to 1.11)
