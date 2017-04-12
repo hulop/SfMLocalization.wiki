@@ -1,1 +1,1 @@
-TBD (openMVG will be updated to 1.0, ceres will be updated to 1.11)
+TBD (openMVG will be updated to 1.1, ceres will be updated to 1.11)
