@@ -185,6 +185,9 @@ Build following C++ projects from Eclipse
 4. If you find "Release" folder and executable file in "Release" folder after building project, project setting is successfully changed to "Release" mode.  
   
 ## Setup Python environment
+Open the folder "PyVisionLocalizeCommon/src/hulo_transform", and replace transromations.py from the file in following URL.  
+http://www.lfd.uci.edu/~gohlke/code/transformations.py  
+  
 Set PYTHONPATH for "PyVisionLocalizeCommon/src".  
 If you checkout the code to "/home/ishihara/workspace", please add following line to your .bashrc.  
   
