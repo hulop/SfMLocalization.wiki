@@ -1,6 +1,8 @@
 # version:0.3
 This version has following updates
 * stabilize transformation from SfM coordinate to real-world coordinate by using transformations.py
+* use guided feature matching for reconstructing SfM Model
+* fix minor bugs of SfM model merge
 * update the version of OpenMVG to 1.1
 
 # version:0.2
