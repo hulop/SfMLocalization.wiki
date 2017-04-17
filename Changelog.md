@@ -1,3 +1,8 @@
+# version:0.3
+This version has following updates
+* stabilize transformation from SfM coordinate to real-world coordinate by using transformations.py
+* update the version of OpenMVG to 1.1
+
 # version:0.2
 This version has following updates
 * accelerate reconstruction and localization speed by using iBeacon
