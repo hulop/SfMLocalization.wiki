@@ -47,5 +47,5 @@ Please undistort input videos before reconstructing 3D models by following steps
 
 ```
 $ cd PyCalibration/src
-$ python calibrate.py <model project directory path>
+$ python calibrate.py <regular expression pattern for calibration image file paths>
 ```
