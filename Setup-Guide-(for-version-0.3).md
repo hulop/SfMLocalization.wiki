@@ -1,4 +1,5 @@
 This page explains how to setup SfMLocalization tools on Ubuntu 14.04.  
+Note : openMVG 1.1 will crash with some Eigen version. For the detail, see [here](https://github.com/openMVG/openMVG/issues/703).
 
 # Install dependent software  
 1. Install Ubuntu 14.04  
