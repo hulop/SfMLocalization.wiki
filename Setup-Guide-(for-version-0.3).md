@@ -190,11 +190,11 @@ Type following command from console
 
 `$ export OpenCV_DIR=<directory where OpenCVConfig.cmake is installed>`  
 `$ export Ceres_DIR=<directory where CeresConfig.cmake is installed>`  
-`$ cd SfMLocalization`
-`$ mkdir build`
-`$ cd build`
-`$ cmake ../`
-`$ make`
+`$ cd SfMLocalization`  
+`$ mkdir build`  
+`$ cd build`  
+`$ cmake ../`  
+`$ make`  
 
 ## Setup Python environment
 Open the folder "PyVisionLocalizeCommon/src/hulo_transform", and replace transromations.py from the file in following URL.  
