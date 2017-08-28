@@ -170,7 +170,7 @@ Check out code from [here](https://github.com/hulop/SfMLocalization).
   
 **Caution.** Please note that you should have all projects in your Eclipse workspace. If you have only links to projects in your workspace, build process will fail.  
   
-## Build C++ projects
+## Build C++ projects (when using Eclipse)
 Build following C++ projects from Eclipse  
   
 * ExtFeatAndMatch
@@ -184,7 +184,18 @@ Build following C++ projects from Eclipse
 2. select right click menu "Properties"  
 3. select "C/C++ Build" and click "Manage Configurations". Set Active for "Release" configuration.  
 4. If you find "Release" folder and executable file in "Release" folder after building project, project setting is successfully changed to "Release" mode.  
-  
+
+## Build C++ projects (when using cmake)
+Type following command from console
+
+`$ export OpenCV_DIR=<directory where OpenCVConfig.cmake is installed>`  
+`$ export Ceres_DIR=<directory where CeresConfig.cmake is installed>`  
+`$ cd SfMLocalization`
+`$ mkdir build`
+`$ cd build`
+`$ cmake ../`
+`$ make`
+
 ## Setup Python environment
 Open the folder "PyVisionLocalizeCommon/src/hulo_transform", and replace transromations.py from the file in following URL.  
 http://www.lfd.uci.edu/~gohlke/code/transformations.py  
