@@ -1,4 +1,5 @@
 This page is for future version. New version will use following libraries  
+  
 openMVG 1.2  
 ceres 1.12.0  
 Eigen 3.3.1  
@@ -107,11 +108,11 @@ SET (LOCAL_GIT_DIRECTORY)
 If you want to use Ceres without LGPL dependency, create Makefile by the steps 1. If you can depend on LGPL software, create Makefile by the steps 2 (SuiteSparse will be used in Ceres).  
 
 1. Do not use SuiteSparse (This is recommended setting. 3D reconstruction will be slower, but there is no dependency on LGPL software.)  
-`$ cmake -DSUITESPARSE:BOOL=OFF -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+`$ cmake -DSUITESPARSE:BOOL=OFF -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release -DEIGEN_INCLUDE_DIR=/opt/eigen-3.3.1/include/eigen3 ../ceres-solver-1.12.0`  
   
 2. Use SuiteSparse (3D reconstruction will be faster. If you use SuiteSparse, please add library dependency "-lcholmod" for our C++ Eclipse projects by yourself.)  
 `$ apt-get install libsuitesparse-dev`  
-`$ cmake -DSUITESPARSE:BOOL=ON -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release ../ceres-solver-1.10.0`  
+`$ cmake -DSUITESPARSE:BOOL=ON -DEIGENSPARSE:BOOL=OFF -DCXSPARSE:BOOL=OFF -DGFLAGS:BOOL=OFF -DMINIGLOG:BOOL=ON -DCMAKE_BUILD_TYPE=Release -DEIGEN_INCLUDE_DIR=/opt/eigen-3.3.1/include/eigen3 ../ceres-solver-1.12.0`  
   
 After you create Makefile, please type following commands.  
 `$ make -j4`  
@@ -122,11 +123,11 @@ Install Graphviz (not required, but OpenMVG will show warnings in reconstruction
   
 `$ apt-get install graphviz`
 
-## install OpenMVG 1.1
+## install OpenMVG 1.2
 use following commands in the directory where you want to build OpenMVG  
   
-(use this to get specific version, v1.1)  
-`$ git clone -b v1.1 --recursive https://github.com/openMVG/openMVG.git`  
+(use this to get specific version, v1.2)  
+`$ git clone -b v1.2 --recursive https://github.com/openMVG/openMVG.git`  
   
 To make OpenMVG work with Node.js, you need to modify build setting. Open the file "openMVG/src/CMakeLists.txt" by text editor, and add option "-fPIC" to 101th line, and 102th line.  
   
