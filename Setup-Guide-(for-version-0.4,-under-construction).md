@@ -133,7 +133,7 @@ use following commands in the directory where you want to build OpenMVG
 (use this to get specific version, v1.2)  
 `$ git clone -b v1.2 --recursive https://github.com/openMVG/openMVG.git`  
   
-To make OpenMVG work with Node.js, you need to modify build setting. Open the file "openMVG/src/CMakeLists.txt" by text editor, and add option "-fPIC" to 101th line, and 102th line.  
+To make OpenMVG work with Node.js, you need to modify build setting. Open the file "openMVG/src/CMakeLists.txt" by text editor, and add option "-fPIC" to 118th line, and 119th line.  
   
 [original CMakeLists.txt]  
 ```
@@ -156,12 +156,12 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 `$ mkdir openMVG_Build`  
 `$ cd openMVG_Build`  
 `$ export OpenCV_DIR=/opt/opencv-3.0.0/share/OpenCV`  
-`$ cmake -DCMAKE_BUILD_TYPE=Release -DOpenMVG_BUILD_TESTS:BOOL=ON -DOpenMVG_BUILD_EXAMPLES:BOOL=ON -DCERES_EIGEN_VERSION="3.2.0" -DEIGEN_INCLUDE_DIR_HINTS:STRING="/usr/include/eigen3/" -DCERES_DIR_HINTS="/usr/local" -DOpenMVG_USE_OPENCV=ON -DOpenMVG_USE_OCVSIFT:BOOL=ON . ../openMVG/src/`  
+`$ cmake -DCMAKE_BUILD_TYPE=Release -DOpenMVG_BUILD_TESTS:BOOL=ON -DOpenMVG_BUILD_EXAMPLES:BOOL=ON -DCERES_EIGEN_VERSION="3.3.1" -DEIGEN_INCLUDE_DIR_HINTS:STRING="/opt/eigen-3.3.1/include/eigen3/" -DCERES_DIR_HINTS="/usr/local" -DOpenMVG_USE_OPENCV=ON -DOpenMVG_USE_OCVSIFT:BOOL=ON . ../openMVG/src/`  
 `$ make -j4`  
 `$ make test`  
 `$ sudo make install`  
   
-## setting after install openMVG 1.1
+## setting after install openMVG 1.2
 You will find the file "/usr/local/share/openMVG/sensor_width_camera_database.txt". Copy this file as "cameraGenerated.txt" by following command.  
   
 `$ sudo cp /usr/local/share/openMVG/sensor_width_camera_database.txt /usr/local/share/openMVG/cameraGenerated.txt`  
