@@ -84,14 +84,16 @@ Install Ceres by following commands.
 `$ tar zxf ceres-solver-1.12.0.tar.gz`  
 `$ cd bld`  
   
-To use ceres from node.js, open CMakeLists.txt, and add `-fPIC` option to `CMAKE_C_FLAGS` and `CMAKE_CXX_FLAGS` by adding following lines after the line 39.  
+To use ceres from node.js, open CMakeLists.txt, and add `-fPIC` option to `CMAKE_C_FLAGS` and `CMAKE_CXX_FLAGS` by adding following lines after the line 40.  
   
 [original CMakeLists.txt]  
 ```
 PROJECT(CERES C CXX)
 
-# Set up the git hook to make Gerrit Change-Id: lines in commit messages.
-SET (LOCAL_GIT_DIRECTORY)
+# Make CMake aware of the cmake folder for local FindXXX scripts,
+# append rather than set in case the user has passed their own
+# additional paths via -D.
+list(APPEND CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/cmake")
 ```
   
 [modified CMakeLists.txt]  
@@ -101,8 +103,10 @@ PROJECT(CERES C CXX)
 SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fPIC")
 SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -fPIC")
 
-# Set up the git hook to make Gerrit Change-Id: lines in commit messages.
-SET (LOCAL_GIT_DIRECTORY)
+# Make CMake aware of the cmake folder for local FindXXX scripts,
+# append rather than set in case the user has passed their own
+# additional paths via -D.
+list(APPEND CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/cmake")
 ```
   
 If you want to use Ceres without LGPL dependency, create Makefile by the steps 1. If you can depend on LGPL software, create Makefile by the steps 2 (SuiteSparse will be used in Ceres).  
