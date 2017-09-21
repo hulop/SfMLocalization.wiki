@@ -3,6 +3,10 @@ This page is for future version. New version will use following libraries
 openMVG 1.2  
 ceres 1.12.0  
 Eigen 3.3.1  
+  
+Compilation is tested with cmake 3.9.2, g++ 5.4.1.  
+  
+***
 
 This page explains how to setup SfMLocalization tools on Ubuntu 14.04.  
 
