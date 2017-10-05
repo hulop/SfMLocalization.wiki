@@ -208,10 +208,11 @@ Type following command from console
 
 `$ export OpenCV_DIR=<directory where OpenCVConfig.cmake is installed>`  
 `$ export Ceres_DIR=<directory where CeresConfig.cmake is installed>`  
+`$ export OpenMVG_DIR=<directory where openMVG is installed>`  
 `$ cd SfMLocalization`  
 `$ mkdir build`  
 `$ cd build`  
-`$ cmake ../`  
+`$ cmake -DEIGEN_INCLUDE_DIR=/opt/eigen-3.3.1/include/eigen3 ../`  
 `$ make`  
 
 ## Setup Python environment
