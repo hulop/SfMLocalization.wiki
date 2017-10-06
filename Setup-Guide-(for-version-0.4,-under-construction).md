@@ -4,7 +4,7 @@ openMVG 1.2
 ceres 1.12.0  
 Eigen 3.3.1  
   
-Compilation is tested with cmake 3.9.2, g++ 5.4.1.  
+Compilation is tested with cmake 3.9.2, g++ 5.4.1.  (compile openMVG 1.2 with older cmake will cause problem)
   
 ***
 
