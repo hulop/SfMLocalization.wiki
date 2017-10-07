@@ -160,7 +160,7 @@ After modifying "openMVG/src/CMakeLists.txt", start build by following steps.
 `$ mkdir openMVG_Build`  
 `$ cd openMVG_Build`  
 `$ export OpenCV_DIR=/opt/opencv-3.0.0/share/OpenCV`  
-`$ /opt/cmake-3.9.2/bin/cmake -DCMAKE_BUILD_TYPE=Release -DOpenMVG_BUILD_TESTS:BOOL=ON -DOpenMVG_BUILD_EXAMPLES:BOOL=ON -DCERES_EIGEN_VERSION="3.3.1" -DEIGEN_INCLUDE_DIR_HINTS:STRING="/opt/eigen-3.3.1/include/eigen3/" -DCERES_DIR_HINTS="/usr/local" -DOpenMVG_USE_OPENCV=ON -DOpenMVG_USE_OCVSIFT:BOOL=ON -DUSE_AVX2=FALSE -DCMAKE_INSTALL_PREFIX="/opt/openMVG-1.2" . ../openMVG/src/`  
+`$ /opt/cmake-3.9.2/bin/cmake -DCMAKE_BUILD_TYPE=Release -DOpenMVG_BUILD_TESTS:BOOL=ON -DOpenMVG_BUILD_EXAMPLES:BOOL=ON -DCERES_EIGEN_VERSION="3.3.1" -DEIGEN_INCLUDE_DIR_HINTS:STRING="/opt/eigen-3.3.1/include/eigen3/" -DCERES_DIR_HINTS="/usr/local" -DOpenMVG_USE_OPENCV=ON -DOpenMVG_USE_OCVSIFT:BOOL=ON -DUSE_AVX2=FALSE -DEIGEN_DONT_VECTORIZE=1 -DCMAKE_INSTALL_PREFIX="/opt/openMVG-1.2" . ../openMVG/src/`  
 `$ make -j4`  
 `$ make test`  
 `$ sudo make install`  
