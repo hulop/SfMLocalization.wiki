@@ -58,6 +58,26 @@ disable libdc1394 by following command if you want to suppress warning [(See her
   
 `$ sudo ln /dev/null /dev/raw1394`  
   
+## (Optional step) install OpenCV 3.2
+use following commands in the directory where you want to build OpenCV  
+  
+`$ mkdir -p opencv/bld`  
+`$ cd opencv`  
+`$ wget https://github.com/Itseez/opencv/archive/3.2.0.zip -O opencv-3.2.0.zip`  
+`$ unzip opencv-3.2.0.zip`  
+`$ wget https://github.com/Itseez/opencv_contrib/archive/3.2.0.zip -O opencv-contrib-3.2.0.zip`  
+`$ unzip opencv-contrib-3.2.0.zip`  
+`$ cd bld`  
+`$ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.2.0 -D WITH_VTK=ON -D WITH_OPENMP=ON -D WITH_CUDA=OFF -D OPENCV_EXTRA_MODULES_PATH=/home/ishihara/package/opencv/opencv_contrib-3.2.0/modules /home/ishihara/package/opencv/opencv-3.2.0`  
+`$ make -j4`  
+`$ sudo make install`  
+`$ sudo ldconfig`  
+
+## (Optional step) setting after installing OpenCV 3.2  
+disable libdc1394 by following command if you want to suppress warning [(See here for detail)](http://stackoverflow.com/questions/12689304/ctypes-error-libdc1394-error-failed-to-initialize-libdc1394)  
+  
+`$ sudo ln /dev/null /dev/raw1394`  
+  
 ## user settings to use OpenCV 3.0  
 add following lines to the file ".bashrc"  
   
