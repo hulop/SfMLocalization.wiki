@@ -68,7 +68,7 @@ use following commands in the directory where you want to build OpenCV
 `$ wget https://github.com/Itseez/opencv_contrib/archive/3.2.0.zip -O opencv-contrib-3.2.0.zip`  
 `$ unzip opencv-contrib-3.2.0.zip`  
 `$ cd bld`  
-`$ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.2.0 -D WITH_VTK=ON -D WITH_OPENMP=ON -D WITH_CUDA=OFF -D OPENCV_EXTRA_MODULES_PATH=/home/ishihara/package/opencv/opencv_contrib-3.2.0/modules /home/ishihara/package/opencv/opencv-3.2.0`  
+`$ /home/tatsuya/opt/cmake/bin/cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/home/tatsuya/opt/opencv-3.2.0 -D WITH_VTK=ON -D WITH_OPENMP=ON -D WITH_CUDA=OFF -D WITH_LAPACK=OFF -D BUILD_TESTS=OFF -D BUILD_PERF_TESTS=OFF -D OPENCV_EXTRA_MODULES_PATH=/home/tatsuya/package/opencv-3.2.0/opencv_contrib-3.2.0/modules /home/tatsuya/package/opencv-3.2.0/opencv-3.2.0`  
 `$ make -j4`  
 `$ sudo make install`  
 `$ sudo ldconfig`  
