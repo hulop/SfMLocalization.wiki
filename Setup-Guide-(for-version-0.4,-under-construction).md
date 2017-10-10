@@ -224,15 +224,12 @@ Build following C++ projects from Eclipse
 4. If you find "Release" folder and executable file in "Release" folder after building project, project setting is successfully changed to "Release" mode.  
 
 ## Build C++ projects (when using cmake)
-Type following command from console
+Edit CMakeLists.txt in SfMLocalization project and modify variable for "OpenCV_DIR", "Eigen3_DIR", "EIGEN_INCLUDE_DIR", "Ceres_DIR", "OpenMVG_DIR", then type following command from console
 
-`$ export OpenCV_DIR=<directory where OpenCVConfig.cmake is installed>`  
-`$ export Ceres_DIR=<directory where CeresConfig.cmake is installed>`  
-`$ export OpenMVG_DIR=<directory where openMVG is installed>`  
 `$ cd SfMLocalization`  
 `$ mkdir build`  
 `$ cd build`  
-`$ cmake -DEIGEN_INCLUDE_DIR=/opt/eigen-3.3.1/include/eigen3 ../`  
+`$ cmake ../`  
 `$ make`  
 
 ## Setup Python environment
